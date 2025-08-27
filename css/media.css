@@ -1,0 +1,81 @@
+@media (max-width:999px) {
+    
+    .container{
+        grid-template-areas: "head head head  " 
+                            "main main main  " !important;
+
+        
+                            
+       
+    }
+    .main-content{
+        grid-template-areas: "left"
+                             "right" !important;
+        grid-template-columns: repeat(1,1fr)  !important;
+    }
+
+
+    .sidebar ,.profile-name,.header-searchbar input{
+        display: none;
+    }
+    .main-searchbar {
+        display: flex !important;
+    }
+    .header-dashboard{
+        display: none !important;
+    }
+    .user-message-list{
+        right: 10% !important;
+    }
+    .sidebar-chat{
+        display: none;
+    }
+    .message-chat{
+        width: 100% !important;
+    }
+    .first-row-wallet{
+        flex-wrap: wrap;
+    }
+    .wallet-cards,.wallet-invoices{
+        width: 100% !important;
+    }
+ 
+}
+
+@media (max-width:566px) {
+    .graph-data{
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    }
+    .wallet-cards-row, .payment-method-cards{
+        flex-wrap: wrap;
+    }
+    .wallet-cards-bank,.wallet-card-balance, .payment-method-carditem{
+        width: 100% !important;
+    }
+  
+   
+}
+
+
+
+
+@media (min-width:999px) {
+    
+    .main-searchbar {
+        display: none !important;
+    }
+    .header .burger-menu{
+        display: none !important;
+    }
+    .sidebar-chat-btn{
+        display: none;
+    }
+}
+
+@media (max-width:1200px) {
+    .main-content-right .currencies{
+        grid-template-columns: repeat(auto-fit,minmax(240px,1fr)) !important;
+        /*اگر نمیتونی به عناصر 230 پیکسل عرض بدی اونارو بنداز ردیف بعدی
+        مثلا اگه عرض کانتینر ما 400 پیکسل باشه دوتا 230 توش جا نمیهش و یکیشو میندازه ردیف بعدی*/
+    }
+}
